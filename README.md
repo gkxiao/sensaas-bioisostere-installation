@@ -57,3 +57,13 @@ cat slogflex            # 期望 Best: gfit+hfit= 0.899
 1. `chmod +x *.py *.pl`
 2. `meta-sensaas.py` / `meta-sensaasflex.py` / `sensaasflex.py` 的 linux/darwin 分支，调用子脚本处改成 `"python " + ...`（原代码直接执行脚本、依赖 shebang `#!/usr/bin/python3.7`，绝对路径在本机不存在）。`sensaasflex.py` 中 `lea3d-*.pl` 同理改成 `"perl " + ...`。
 3. `sensaas-bioisostere.pl` 第 62 行的 `–s mean` 是 en-dash（U+2013）不是连字符，`-s mean` 未生效（score_type 静默退回 source）→ 改成 `-s mean`。
+
+## 6. 运行方式
+`sensaas-bioisostere`算例运行方式：
+```bash
+source /public/gkxiao/bin/mamba_init.sh && mamba activate sensaas
+cd /public/gkxiao/sensaas_test/ex2
+perl /public/gkxiao/software/sensaas-bioisostere/sensaas-bioisostere.pl \
+  /public/gkxiao/software/sensaas-bioisostere/examples/7jjg_B_VCD.sdf lib1.sdf 2 \
+  /public/gkxiao/software/sensaas-bioisostere/db/test.sdf
+```
