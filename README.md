@@ -67,3 +67,6 @@ perl /public/gkxiao/software/sensaas-bioisostere/sensaas-bioisostere.pl \
   /public/gkxiao/software/sensaas-bioisostere/examples/7jjg_B_VCD.sdf lib1.sdf 2 \
   /public/gkxiao/software/sensaas-bioisostere/db/test.sdf
 ```
+
+## 7. 迁移到最新的平台，减少维护成本
+[sensaas26](https://github.com/gkxiao/sensaas26)是把 [SENSAAS](https://github.com/SENSAAS) 家族的 4 个工具（sensaas、sensaas-bioisostere、sensaas-py、sensaas-flex） 迁移到 Python 3.13 + RDKit 2026.09.2 + NumPy 2.5.5 + Open3D 0.20.0 的版本，推荐使用。教程：[tutorial_7jjg](https://github.com/gkxiao/sensaas-bioisostere-installation/tree/main/tutorial_7jjg)
